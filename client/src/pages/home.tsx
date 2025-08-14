@@ -63,6 +63,7 @@ export default function Home() {
         isOpen={isQuoteModalOpen} 
         onClose={() => setIsQuoteModalOpen(false)} 
       />
+
       {/* Hero Section */}
       <section id="home" className="pt-16 lg:pt-20">
         <div className="relative bg-gradient-to-br from-forest-light to-forest-dark text-white">
@@ -75,7 +76,7 @@ export default function Home() {
             />
           </div>
           
-          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32 text-center">
+          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
             <div className="max-w-4xl">
               <h1 className="text-4xl lg:text-6xl font-serif font-bold mb-6 leading-tight" data-testid="text-hero-title">
                 Transform Your Special <br />
@@ -191,6 +192,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+
       {/* About Section */}
       <section id="about" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -258,6 +260,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+
       {/* Services Section */}
       <section id="services" className="py-20 bg-cream-main">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -317,6 +320,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+
       {/* Gallery Section */}
       <section id="gallery" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -373,6 +377,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+
       {/* Service Area Section */}
       <section id="service-area" className="py-20 bg-cream-main">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -481,6 +486,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+
       {/* Contact Section */}
       <section id="contact" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -741,6 +747,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+
       <Footer />
     </div>
   );
