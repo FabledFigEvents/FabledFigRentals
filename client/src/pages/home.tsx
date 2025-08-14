@@ -66,30 +66,45 @@ export default function Home() {
 
       {/* Hero Section */}
       <section id="home" className="pt-16 lg:pt-20">
-        <div className="relative bg-gradient-to-br from-forest-light to-forest-dark text-white">
+        <div className="relative bg-gradient-to-br from-forest-light via-forest-dark to-forest-accent text-white min-h-[85vh] flex items-center">
           <div className="absolute inset-0 z-0">
             <img 
               src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080" 
               alt="Elegant outdoor wedding reception" 
-              className="w-full h-full object-cover opacity-20"
+              className="w-full h-full object-cover opacity-15"
               data-testid="img-hero-background"
             />
           </div>
           
-          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
-            <div className="max-w-4xl">
-              <h1 className="text-4xl lg:text-6xl font-serif font-bold mb-6 leading-tight" data-testid="text-hero-title">
+          {/* Decorative Elements */}
+          <div className="absolute inset-0 z-5 overflow-hidden">
+            <div className="absolute top-20 left-10 w-32 h-32 bg-gold-main/10 rounded-full blur-xl animate-pulse"></div>
+            <div className="absolute bottom-32 right-20 w-48 h-48 bg-forest-accent/20 rounded-full blur-2xl animate-pulse delay-1000"></div>
+            <div className="absolute top-1/2 left-1/4 w-20 h-20 bg-gold-light/15 rounded-full blur-lg animate-pulse delay-500"></div>
+          </div>
+          
+          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32 text-center">
+            <div className="max-w-5xl mx-auto">
+              <div className="mb-8">
+                <div className="inline-block bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full text-sm font-medium text-gold-light border border-white/20 mb-6">
+                  Premium Event Rentals • Austin, Texas
+                </div>
+              </div>
+              
+              <h1 className="text-5xl lg:text-7xl font-serif font-bold mb-8 leading-tight tracking-tight" data-testid="text-hero-title">
                 Transform Your Special <br />
-                <span className="text-gold-light">Moments</span> into <br />
+                <span className="text-transparent bg-gradient-to-r from-gold-light to-gold-main bg-clip-text">Moments</span> into <br />
                 Unforgettable Memories
               </h1>
-              <p className="text-xl lg:text-2xl mb-8 opacity-90 leading-relaxed" data-testid="text-hero-subtitle">
+              
+              <p className="text-xl lg:text-2xl mb-12 opacity-95 leading-relaxed max-w-3xl mx-auto font-light" data-testid="text-hero-subtitle">
                 {BUSINESS_INFO.subtitle}
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              
+              <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
                 <Button
                   onClick={() => setIsQuoteModalOpen(true)}
-                  className="bg-gold-main text-forest-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gold-light transition-colors duration-300"
+                  className="bg-gradient-to-r from-gold-main to-gold-dark text-forest-dark px-10 py-5 rounded-xl font-semibold text-lg hover:from-gold-light hover:to-gold-main transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
                   data-testid="button-get-instant-quote"
                 >
                   Get Instant Quote
@@ -103,12 +118,28 @@ export default function Home() {
                       window.scrollTo({ top: offset, behavior: "smooth" });
                     }
                   }}
-                  className="border-2 border-white text-white bg-transparent px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-forest-dark transition-all duration-300"
+                  className="border-2 border-white/50 text-white bg-white/10 backdrop-blur-sm px-10 py-5 rounded-xl font-semibold text-lg hover:bg-white hover:text-forest-dark transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
                   style={{ color: 'white' }}
                   data-testid="button-view-rentals"
                 >
                   View Our Rentals
                 </Button>
+              </div>
+              
+              {/* Modern Statistics Bar */}
+              <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-2xl mx-auto">
+                <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+                  <div className="text-3xl font-bold text-gold-light mb-1">50+</div>
+                  <div className="text-sm text-white/80 font-medium">Cities Served</div>
+                </div>
+                <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+                  <div className="text-3xl font-bold text-gold-light mb-1">Premium</div>
+                  <div className="text-sm text-white/80 font-medium">Quality Rentals</div>
+                </div>
+                <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+                  <div className="text-3xl font-bold text-gold-light mb-1">24hr</div>
+                  <div className="text-sm text-white/80 font-medium">Response Time</div>
+                </div>
               </div>
             </div>
           </div>
