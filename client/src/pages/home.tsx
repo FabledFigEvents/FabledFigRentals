@@ -85,12 +85,6 @@ export default function Home() {
           
           <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32 text-center">
             <div className="max-w-5xl mx-auto">
-              <div className="mb-8">
-                <div className="inline-block bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full text-sm font-medium text-gold-light border border-white/20 mb-6">
-                  Premium Event Rentals • Austin, Texas
-                </div>
-              </div>
-              
               <h1 className="text-5xl lg:text-7xl font-serif font-bold mb-8 leading-tight tracking-tight" data-testid="text-hero-title">
                 Transform Your Special <br />
                 <span className="text-transparent bg-gradient-to-r from-gold-light to-gold-main bg-clip-text">Moments</span> into <br />
@@ -124,22 +118,6 @@ export default function Home() {
                 >
                   View Our Rentals
                 </Button>
-              </div>
-              
-              {/* Modern Statistics Bar */}
-              <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-2xl mx-auto">
-                <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
-                  <div className="text-3xl font-bold text-gold-light mb-1">50+</div>
-                  <div className="text-sm text-white/80 font-medium">Cities Served</div>
-                </div>
-                <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
-                  <div className="text-3xl font-bold text-gold-light mb-1">Premium</div>
-                  <div className="text-sm text-white/80 font-medium">Quality Rentals</div>
-                </div>
-                <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
-                  <div className="text-3xl font-bold text-gold-light mb-1">24hr</div>
-                  <div className="text-sm text-white/80 font-medium">Response Time</div>
-                </div>
               </div>
             </div>
           </div>
