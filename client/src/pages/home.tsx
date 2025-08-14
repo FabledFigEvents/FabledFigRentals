@@ -103,7 +103,8 @@ export default function Home() {
                       window.scrollTo({ top: offset, behavior: "smooth" });
                     }
                   }}
-                  className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-forest-dark transition-all duration-300"
+                  className="border-2 border-white text-white bg-transparent px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-forest-dark transition-all duration-300"
+                  style={{ color: 'white' }}
                   data-testid="button-view-rentals"
                 >
                   View Our Rentals
