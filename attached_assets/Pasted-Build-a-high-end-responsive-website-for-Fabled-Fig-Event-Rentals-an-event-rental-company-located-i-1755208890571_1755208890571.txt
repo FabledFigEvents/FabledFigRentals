@@ -1,0 +1,52 @@
+Build a high-end, responsive website for Fabled Fig Event Rentals, an event rental company located in northern Austin, Texas, serving the surrounding Austin area within ~50 miles (including Austin, Round Rock, Cedar Park, and other major nearby areas).
+
+Overall Style & Design
+Elegant, modern, and welcoming aesthetic.
+
+“Forest/leafy” vibes with deep greens, warm golds, and soft cream accents.
+
+Large, high-quality imagery placeholders for event scenes (tables, chairs, décor, etc.).
+
+Clean typography, mobile-first responsive design, smooth animations.
+
+Pages to Include (First Draft)
+Home – Brief intro to the company, service area, and unique selling points.
+
+About Us – Company story, values, and mission.
+
+Services & Rentals – Categories of event rentals with placeholder images and descriptions.
+
+Gallery – Showcase of past event setups (use stock placeholders for now).
+
+Service Area – Map and list of cities served (Austin, Round Rock, Cedar Park, and other major locations within 50 miles).
+
+Contact – Contact form (non-functional placeholder for now), phone, and email.
+
+Future Functionality Specification (Placeholder Now)
+Instant Online Pricing & Quote Tool:
+
+Users select rental items, quantities, and event date.
+
+Site calculates a real-time quote including delivery/setup fees.
+
+For now: Include a visually styled “Get an Instant Quote” button and a non-functional form modal with sample inputs.
+
+Technical Requirements
+Use a modern front-end framework (React, Next.js, or similar) with clean component structure for easy expansion.
+
+SEO-friendly structure and semantic HTML.
+
+Well-organized SCSS/CSS modules or Tailwind CSS for styling.
+
+Images and text should be in clearly marked placeholders for later replacement.
+
+Navigation should be reusable and consistent across pages.
+
+Include meta tags, favicon placeholder, and Open Graph tags for social media sharing.
+
+Delivery
+Provide fully functional code that runs locally and can be deployed to a production host.
+
+Comment code where customization is expected in future stages (e.g., pricing logic, inventory database connections, gallery images).
+
+Goal: Produce a professional, extensible first-draft website ready for future enhancements, with placeholders for the “Instant Quote” system and easily swappable content.
